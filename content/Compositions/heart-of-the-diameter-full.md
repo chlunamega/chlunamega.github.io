@@ -4,6 +4,9 @@ subtitle: (fl., sopr. sax, bari. sax, vl., perc., electronics)
 duration: "32' 15\""
 slug: heart-of-the-diameter-full
 image: NGC-188.png
+seo_image: heart-of-the-diameter-social.jpg
+seo_image_width: 1200
+seo_image_height: 630
 img_width: 400
 pdf: heart-of-the-diameter.pdf_DESCRIPTION_Heart of the Diameter (score)
 year: 2024
